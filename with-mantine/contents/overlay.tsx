@@ -1,7 +1,7 @@
 import { Anchor, Button, Input, Stack, Text } from "@mantine/core"
 import mantineCssText from "data-text:@mantine/core/styles.css"
 import mantineOverrideCssText from "data-text:~styles/mantine-override.css"
-import type { PlasmoCSConfig, PlasmoGetStyle } from "plasmo"
+import type { PlasmoCSConfig, PlasmoGetStyle } from "@extenso/cli"
 import { useState } from "react"
 
 import { ThemeProvider } from "~theme"

@@ -1,5 +1,5 @@
 import * as InboxSDK from "@inboxsdk/core"
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
 export const config: PlasmoCSConfig = {
   matches: ["https://mail.google.com/*"],

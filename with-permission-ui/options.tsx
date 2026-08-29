@@ -1,4 +1,4 @@
-import { StorageToggle } from "@plasmohq/permission-ui"
+import { StorageToggle } from "@extenso/permission-ui"
 
 function OptionsIndex() {
   return (

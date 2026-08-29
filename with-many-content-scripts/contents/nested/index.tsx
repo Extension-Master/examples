@@ -1,4 +1,4 @@
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
 import { quote } from "~core/quote"
 

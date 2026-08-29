@@ -1,6 +1,6 @@
 import { createClient } from "@propelauth/javascript"
 
-import type { PlasmoMessaging } from "@plasmohq/messaging"
+import type { PlasmoMessaging } from "@extenso/messaging"
 
 const client = createClient({
   authUrl: process.env.PLASMO_PUBLIC_AUTH_URL,

@@ -1,5 +1,5 @@
 import Ajv from "ajv"
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
 import expectedBlogRequest from "~assets/expected-blog.json"
 import { getTestFunction } from "~contents-helpers/get-test-function"

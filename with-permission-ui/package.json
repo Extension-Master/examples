@@ -8,13 +8,13 @@
     "louisgv"
   ],
   "scripts": {
-    "dev": "plasmo dev",
-    "build": "plasmo build",
-    "package": "plasmo package"
+    "dev": "extenso dev",
+    "build": "extenso build",
+    "package": "extenso package"
   },
   "dependencies": {
-    "@plasmohq/permission-ui": "workspace:^0.2.5",
-    "plasmo": "workspace:^0.90.5",
+    "@extenso/permission-ui": "workspace:^0.2.5",
+    "@extenso/cli": "workspace:^0.90.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },

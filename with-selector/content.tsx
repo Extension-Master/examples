@@ -1,6 +1,6 @@
-import type { PlasmoCSConfig, PlasmoGetInlineAnchor } from "plasmo"
+import type { PlasmoCSConfig, PlasmoGetInlineAnchor } from "@extenso/cli"
 
-import { querySelector } from "@plasmohq/selector"
+import { querySelector } from "@extenso/selector"
 
 export const config: PlasmoCSConfig = {
   matches: ["https://www.plasmo.com/*", "https://itero.plasmo.com/*"]

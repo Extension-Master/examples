@@ -1,4 +1,4 @@
-import { Storage } from "@plasmohq/storage"
+import { Storage } from "@extenso/storage"
 
 import { AnalyticsEvent } from "./utils"
 

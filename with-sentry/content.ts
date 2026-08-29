@@ -1,4 +1,4 @@
-import type { PlasmoCSConfig } from "plasmo";
+import type { PlasmoCSConfig } from "@extenso/cli";
 import { scope as sentryScope } from "./sentry";
 
 export const config: PlasmoCSConfig = {

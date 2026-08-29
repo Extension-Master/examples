@@ -1,4 +1,4 @@
-import { createProvider } from "puro"
+import { createProvider } from "@extenso/puro"
 import { useContext, useEffect, useState } from "react"
 
 const useUserInfoProvider = () => {

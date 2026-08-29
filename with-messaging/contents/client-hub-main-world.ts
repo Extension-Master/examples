@@ -1,6 +1,6 @@
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
-import { connectToHub } from "@plasmohq/messaging/pub-sub"
+import { connectToHub } from "@extenso/messaging/pub-sub"
 
 export const config: PlasmoCSConfig = {
   world: "MAIN"

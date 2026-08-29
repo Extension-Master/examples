@@ -5,14 +5,14 @@
   "description": "Using Plasmo with Sentry",
   "author": "Plasmo Corp. <foss@plasmo.com>",
   "scripts": {
-    "dev": "plasmo dev",
-    "build": "plasmo build",
-    "package": "plasmo package"
+    "dev": "extenso dev",
+    "build": "extenso build",
+    "package": "extenso package"
   },
   "dependencies": {
     "@sentry/browser": "10.72.0",
     "@sentry/react": "10.72.0",
-    "plasmo": "workspace:^0.90.5",
+    "@extenso/cli": "workspace:^0.90.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },

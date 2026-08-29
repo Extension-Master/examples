@@ -1,6 +1,6 @@
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
-import { sendToBackgroundViaRelay } from "@plasmohq/messaging"
+import { sendToBackgroundViaRelay } from "@extenso/messaging"
 
 export const config: PlasmoCSConfig = {
   matches: ["<all_urls>"],

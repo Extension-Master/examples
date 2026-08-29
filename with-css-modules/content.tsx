@@ -1,5 +1,5 @@
 import styleText from "data-text:./style.module.css"
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
 import * as style from "./style.module.css"
 

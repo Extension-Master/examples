@@ -1,6 +1,6 @@
 import tape from "tape"
 
-import { sendToBackground, sendToBackgroundViaRelay } from "@plasmohq/messaging"
+import { sendToBackground, sendToBackgroundViaRelay } from "@extenso/messaging"
 
 import type { TestRequest } from "~background/messages/test-handler"
 

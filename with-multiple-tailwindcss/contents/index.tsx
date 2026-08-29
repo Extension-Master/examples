@@ -1,5 +1,5 @@
 import cssText from "data-text:~/contents/style.css"
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
 export const config: PlasmoCSConfig = {
   matches: ["https://www.plasmo.com/*"]

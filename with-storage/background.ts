@@ -1,7 +1,7 @@
 import assert from "assert"
 
-import { Storage } from "@plasmohq/storage"
-import { SecureStorage } from "@plasmohq/storage/secure"
+import { Storage } from "@extenso/storage"
+import { SecureStorage } from "@extenso/storage/secure"
 
 const PASSWORD = "password"
 const TEST_KEY = "ship"

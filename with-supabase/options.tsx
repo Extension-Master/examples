@@ -1,9 +1,9 @@
 import type { Provider, User } from "@supabase/supabase-js"
 import { useEffect, useState } from "react"
 
-import { sendToBackground } from "@plasmohq/messaging"
-import { Storage } from "@plasmohq/storage"
-import { useStorage } from "@plasmohq/storage/hook"
+import { sendToBackground } from "@extenso/messaging"
+import { Storage } from "@extenso/storage"
+import { useStorage } from "@extenso/storage/hook"
 
 import { supabase } from "~core/supabase"
 

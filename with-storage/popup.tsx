@@ -1,4 +1,4 @@
-import { useStorage } from "@plasmohq/storage/hook"
+import { useStorage } from "@extenso/storage/hook"
 
 function IndexPopup() {
   const [openCount] = useStorage<number>("open-count", (storedCount) =>

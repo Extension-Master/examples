@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-import { sendToBackground, sendToContentScript } from "@plasmohq/messaging"
+import { sendToBackground, sendToContentScript } from "@extenso/messaging"
 
 function IndexPopup() {
   const [txHash, setTxHash] = useState(undefined)

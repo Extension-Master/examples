@@ -9,7 +9,7 @@ import type {
   PlasmoCSUIProps,
   PlasmoGetInlineAnchorList,
   PlasmoGetStyle
-} from "plasmo"
+} from "@extenso/cli"
 import type { FC } from "react"
 
 import { ThemeProvider } from "~theme"

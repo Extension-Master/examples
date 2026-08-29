@@ -1,6 +1,6 @@
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
-import { useMessage } from "@plasmohq/messaging/hook"
+import { useMessage } from "@extenso/messaging/hook"
 
 export const config: PlasmoCSConfig = {
   all_frames: true

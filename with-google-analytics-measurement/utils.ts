@@ -1,4 +1,4 @@
-import { Storage } from "@plasmohq/storage"
+import { Storage } from "@extenso/storage"
 
 if (!process.env.PLASMO_PUBLIC_GTAG_ID) {
   throw new Error("PLASMO_PUBLIC_GTAG_ID environment variable not set.")

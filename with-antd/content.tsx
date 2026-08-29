@@ -1,7 +1,7 @@
 import { StyleProvider } from "@ant-design/cssinjs"
 import Button from "antd/es/button"
 import antdResetCssText from "data-text:antd/dist/reset.css"
-import type { PlasmoCSConfig, PlasmoGetShadowHostId } from "plasmo"
+import type { PlasmoCSConfig, PlasmoGetShadowHostId } from "@extenso/cli"
 
 import { ThemeProvider } from "~theme"
 

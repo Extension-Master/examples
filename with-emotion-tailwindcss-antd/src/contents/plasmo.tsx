@@ -8,7 +8,7 @@ import type {
   PlasmoCSConfig,
   PlasmoCSUIProps,
   PlasmoGetInlineAnchor
-} from "plasmo"
+} from "@extenso/cli"
 
 import ButtonGroup from "~components/ButtonGroup/ButtonGroup"
 import ButtonItem from "~components/ButtonGroup/ButtonItem"
