@@ -1,5 +1,5 @@
-import type { PlasmoMessaging } from "@plasmohq/messaging"
-import { getPort } from "@plasmohq/messaging/background"
+import type { PlasmoMessaging } from "@extenso/messaging"
+import { getPort } from "@extenso/messaging/background"
 
 const handler: PlasmoMessaging.MessageHandler = async (req, res) => {
   const { a, b } = req.body

@@ -3,7 +3,7 @@ import type {
   PlasmoCSUIJSXContainer,
   PlasmoCSUIProps,
   PlasmoRender
-} from "plasmo"
+} from "@extenso/cli"
 import type { FC } from "react"
 import { createRoot } from "react-dom/client"
 

@@ -14,7 +14,7 @@ import {
   REHYDRATE,
   RESYNC
 } from "@plasmohq/redux-persist"
-import { Storage } from "@plasmohq/storage"
+import { Storage } from "@extenso/storage"
 
 import counterSlice from "~counter-slice"
 

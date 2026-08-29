@@ -8,16 +8,16 @@
     "tbrockman"
   ],
   "scripts": {
-    "dev": "plasmo dev",
+    "dev": "extenso dev",
     "test": "mocha build.test.ts",
-    "build": "plasmo build",
-    "package": "plasmo package"
+    "build": "extenso build",
+    "package": "extenso package"
   },
   "dependencies": {
     "bip39": "3.1.0",
     "buffer": "6.0.3",
     "events": "3.3.0",
-    "plasmo": "workspace:^0.90.5",
+    "@extenso/cli": "workspace:^0.90.5",
     "process": "0.11.10",
     "stream-browserify": "3.0.0"
   },

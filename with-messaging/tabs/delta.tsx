@@ -1,4 +1,4 @@
-import { usePort } from "@plasmohq/messaging/hook"
+import { usePort } from "@extenso/messaging/hook"
 
 type RequestBody = {
   hello: string

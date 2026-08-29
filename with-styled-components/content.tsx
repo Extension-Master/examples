@@ -1,4 +1,4 @@
-import type { PlasmoCSUIProps, PlasmoGetStyle } from "plasmo"
+import type { PlasmoCSUIProps, PlasmoGetStyle } from "@extenso/cli"
 import { useState } from "react"
 import { StyleSheetManager } from "styled-components"
 

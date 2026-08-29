@@ -1,4 +1,4 @@
-import type { PlasmoMessaging } from "@plasmohq/messaging"
+import type { PlasmoMessaging } from "@extenso/messaging"
 
 const handler: PlasmoMessaging.MessageHandler = async (req, res) => {
   chrome.windows.create(

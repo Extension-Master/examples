@@ -9,12 +9,12 @@
     "joacoesteban"
   ],
   "scripts": {
-    "dev": "plasmo dev",
-    "build": "plasmo build",
-    "package": "plasmo package"
+    "dev": "extenso dev",
+    "build": "extenso build",
+    "package": "extenso package"
   },
   "dependencies": {
-    "plasmo": "workspace:^0.90.5",
+    "@extenso/cli": "workspace:^0.90.5",
     "svelte": "4.2.20",
     "svelte-preprocess": "6.0.5"
   },

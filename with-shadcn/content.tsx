@@ -1,5 +1,5 @@
 import cssText from "data-text:~globals.css"
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
 import { LoginForm } from "~components/login-form"
 

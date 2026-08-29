@@ -1,4 +1,4 @@
-import type { PlasmoCSConfig } from "plasmo";
+import type { PlasmoCSConfig } from "@extenso/cli";
 import expectedDom from "data-text:~assets/expected-header.txt";
 import { normalizeStructure } from "~contents-helpers/dom-structure";
 import { getTestFunction } from "~contents-helpers/get-test-function";

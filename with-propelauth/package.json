@@ -5,15 +5,15 @@
   "description": "A Plasmo example with PropelAuth",
   "author": "andrew <support@propelauth.com>",
   "scripts": {
-    "dev": "plasmo dev",
-    "build": "plasmo build",
-    "package": "plasmo package"
+    "dev": "extenso dev",
+    "build": "extenso build",
+    "package": "extenso package"
   },
   "dependencies": {
-    "@plasmohq/messaging": "workspace:^0.7.2",
+    "@extenso/messaging": "workspace:^0.7.2",
     "@propelauth/javascript": "2.0.24",
     "@propelauth/react": "2.1.1",
-    "plasmo": "workspace:^0.90.5",
+    "@extenso/cli": "workspace:^0.90.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },

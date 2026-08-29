@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-import { sendToBackgroundViaRelay } from "@plasmohq/messaging"
+import { sendToBackgroundViaRelay } from "@extenso/messaging"
 
 function IndexPage() {
   const [manifestData, setManifestData] = useState()

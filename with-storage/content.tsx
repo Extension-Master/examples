@@ -1,6 +1,6 @@
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
-import { useStorage } from "@plasmohq/storage/hook"
+import { useStorage } from "@extenso/storage/hook"
 
 export const config: PlasmoCSConfig = {
   matches: ["https://www.plasmo.com/*"]

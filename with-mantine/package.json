@@ -10,14 +10,14 @@
     "HappyGentle"
   ],
   "scripts": {
-    "dev": "plasmo dev",
-    "build": "plasmo build",
-    "package": "plasmo package"
+    "dev": "extenso dev",
+    "build": "extenso build",
+    "package": "extenso package"
   },
   "dependencies": {
     "@mantine/core": "9.5.2",
     "@mantine/hooks": "9.5.2",
-    "plasmo": "workspace:^0.90.5",
+    "@extenso/cli": "workspace:^0.90.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },

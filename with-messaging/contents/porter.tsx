@@ -1,7 +1,7 @@
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 import { useState } from "react"
 
-import { usePort } from "@plasmohq/messaging/hook"
+import { usePort } from "@extenso/messaging/hook"
 
 export const config: PlasmoCSConfig = {
   matches: ["http://localhost:1947/*"]

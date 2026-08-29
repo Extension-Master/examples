@@ -1,5 +1,5 @@
 import cssText from "data-text:~style.css"
-import type { PlasmoCSConfig } from "plasmo"
+import type { PlasmoCSConfig } from "@extenso/cli"
 
 import { CountButton } from "~features/count-button"
 

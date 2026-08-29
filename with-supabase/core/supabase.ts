@@ -1,6 +1,6 @@
 import { createClient } from "@supabase/supabase-js"
 
-import { Storage } from "@plasmohq/storage"
+import { Storage } from "@extenso/storage"
 
 const storage = new Storage({
   area: "local"

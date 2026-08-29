@@ -1,5 +1,5 @@
-import { relayMessage } from "@plasmohq/messaging";
-import type { PlasmoCSConfig } from "plasmo";
+import { relayMessage } from "@extenso/messaging";
+import type { PlasmoCSConfig } from "@extenso/cli";
 
 export const config: PlasmoCSConfig = {
   matches: ["https://www.plasmo.com/*"],
