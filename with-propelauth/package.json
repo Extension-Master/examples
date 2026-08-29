@@ -10,21 +10,21 @@
     "package": "plasmo package"
   },
   "dependencies": {
-    "@plasmohq/messaging": "workspace:*",
-    "@propelauth/javascript": "2.0.11",
-    "@propelauth/react": "2.0.16",
-    "plasmo": "workspace:*",
-    "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "@plasmohq/messaging": "workspace:^0.7.2",
+    "@propelauth/javascript": "2.0.24",
+    "@propelauth/react": "2.1.1",
+    "plasmo": "workspace:^0.90.5",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
   },
   "devDependencies": {
-    "@ianvs/prettier-plugin-sort-imports": "4.1.1",
-    "@types/chrome": "0.0.258",
-    "@types/node": "20.11.5",
-    "@types/react": "18.2.48",
-    "@types/react-dom": "18.2.18",
-    "prettier": "3.2.4",
-    "typescript": "5.3.3"
+    "@ianvs/prettier-plugin-sort-imports": "4.7.1",
+    "@types/chrome": "0.2.7",
+    "@types/node": "26.4.0",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.5",
+    "prettier": "3.9.6",
+    "typescript": "6.0.3"
   },
   "manifest": {
     "host_permissions": [
