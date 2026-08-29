@@ -15,6 +15,6 @@
       ]
     },
     "baseUrl": ".",
-    "types": ["svelte"]
+    "types": ["chrome", "node", "svelte"]
   }
 }
