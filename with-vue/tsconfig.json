@@ -6,7 +6,6 @@
     "paths": {
       "~*": ["./*"]
     },
-    "types": ["vue"],
-    "baseUrl": "."
+    "types": ["chrome", "node", "vue"]
   }
 }
