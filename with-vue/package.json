@@ -21,7 +21,7 @@
     "@types/chrome": "0.2.7",
     "@types/node": "26.4.0",
     "prettier": "3.9.6",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   },
   "manifest": {
     "host_permissions": [
