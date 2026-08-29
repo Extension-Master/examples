@@ -4,7 +4,7 @@ import "~style.css"
 
 function IndexPopup() {
   return (
-    <div className="plasmo-flex plasmo-items-center plasmo-justify-center plasmo-h-16 plasmo-w-40">
+    <div className="extenso:flex extenso:items-center extenso:justify-center extenso:h-16 extenso:w-40">
       <CountButton />
     </div>
   )

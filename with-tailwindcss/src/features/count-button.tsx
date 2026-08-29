@@ -7,11 +7,11 @@ export const CountButton = () => {
     <button
       onClick={() => increase()}
       type="button"
-      className="plasmo-flex plasmo-flex-row plasmo-items-center plasmo-px-4 plasmo-py-2 plasmo-text-sm plasmo-rounded-lg plasmo-transition-all plasmo-border-none
-      plasmo-shadow-lg hover:plasmo-shadow-md
-      active:plasmo-scale-105 plasmo-bg-slate-50 hover:plasmo-bg-slate-100 plasmo-text-slate-800 hover:plasmo-text-slate-900">
+      className="extenso:flex extenso:flex-row extenso:items-center extenso:px-4 extenso:py-2 extenso:text-sm extenso:rounded-lg extenso:transition-all extenso:border-none
+      extenso:shadow-lg extenso:hover:shadow-md
+      extenso:active:scale-105 extenso:bg-slate-50 extenso:hover:bg-slate-100 extenso:text-slate-800 extenso:hover:text-slate-900">
       Count:
-      <span className="plasmo-inline-flex plasmo-items-center plasmo-justify-center plasmo-w-8 plasmo-h-4 plasmo-ml-2 plasmo-text-xs plasmo-font-semibold plasmo-rounded-full">
+      <span className="extenso:inline-flex extenso:items-center extenso:justify-center extenso:w-8 extenso:h-4 extenso:ml-2 extenso:text-xs extenso:font-semibold extenso:rounded-full">
         {count}
       </span>
     </button>
